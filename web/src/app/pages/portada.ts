@@ -21,10 +21,6 @@ const TITULOS: [string, string][] = [['arma', 'Arma'], ['sexo', 'Sexo de la víc
       <h1>Violencia letal y toques de queda en Ecuador</h1>
       <p class="lead">Los homicidios intencionales registrados por el Ministerio del Interior entre 2014 y 2026, un pronóstico por subcircuito con su incertidumbre
         y una evaluación de los toques de queda. Esta página resume cómo son los datos antes de entrar a cada parte.</p>
-      <p class="acciones">
-        <a class="btn-link primario" routerLink="/modelos/semaforo">Ver el mapa y el semáforo</a>
-        <a class="btn-link" routerLink="/modelos">Leer el estudio</a>
-      </p>
     </header>
 
     @if (p(); as d) {
@@ -105,10 +101,7 @@ const TITULOS: [string, string][] = [['arma', 'Arma'], ['sexo', 'Sexo de la víc
     <section aria-labelledby="t-nav">
       <h2 id="t-nav">Dónde seguir</h2>
       <div class="secciones">
-        <a class="card sec" routerLink="/modelos"><span class="n">1</span><h3>El estudio</h3><p>Pregunta de investigación, objetivos, hipótesis, datos, métodos, resultados y límites.</p></a>
-        <a class="card sec" routerLink="/modelos/semaforo"><span class="n">2</span><h3>Mapa y semáforo</h3><p>Semáforo de riesgo por cantón, pronóstico del primer trimestre de 2026 y ficha de cada cantón.</p></a>
-        <a class="card sec" routerLink="/causal"><span class="n">3</span><h3>Resultados causales</h3><p>El efecto estimado de los toques de queda, con los criterios que se cumplieron y los que no.</p></a>
-        <a class="card sec" routerLink="/datos"><span class="n">4</span><h3>Datos y API</h3><p>Catálogo, diccionario de datos, descargas en CSV y ejemplos para consumirlos.</p></a>
+        <a class="card sec" routerLink="/datos"><span class="n">1</span><h3>Datos y API</h3><p>Catálogo, diccionario de datos, descargas en CSV y ejemplos para consumirlos.</p></a>
       </div>
     </section>
   </div>
