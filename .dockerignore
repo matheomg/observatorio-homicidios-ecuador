@@ -1,0 +1,10 @@
+.env
+.git
+data
+db
+web
+trabajo_final
+docker
+__pycache__
+*.pkl
+*.npz

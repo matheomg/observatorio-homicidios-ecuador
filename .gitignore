@@ -1,0 +1,36 @@
+# Secretos y configuración local
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# Datos locales pesados o con campos que no se publican
+data/
+*.pkl
+*.npz
+
+# Angular
+node_modules/
+.angular/
+web/dist/
+
+# Auxiliares de LaTeX y temporales de Word
+*.aux
+*.fdb_latexmk
+*.fls
+*.log
+*.nav
+*.out
+*.snm
+*.synctex.gz
+*.toc
+~$*
+
+# Sistema
+Thumbs.db
+desktop.ini

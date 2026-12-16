@@ -1,0 +1,7 @@
+modelo,comparación,ΔBrier,IC ΔBrier,ΔAUC,IC ΔAUC
+logit,B frente a A,0.0017219259812865442,"(np.float64(-0.0039), np.float64(0.0072))",-0.007993086176861968,"(np.float64(-0.0144), np.float64(-0.0019))"
+logit,C frente a B,0.0010625882689545983,"(np.float64(-0.0017), np.float64(0.0042))",-0.0015289955748939497,"(np.float64(-0.006), np.float64(0.0031))"
+logit,C frente a A,0.0027226803995603287,"(np.float64(-0.004), np.float64(0.0096))",-0.009550516822705834,"(np.float64(-0.0188), np.float64(-0.0))"
+boost,B frente a A,-0.006144543773406587,"(np.float64(-0.0097), np.float64(-0.0029))",0.002790317276118663,"(np.float64(-0.0005), np.float64(0.0061))"
+boost,C frente a B,-0.00034431102895708226,"(np.float64(-0.0038), np.float64(0.0028))",-0.00010440425305510836,"(np.float64(-0.0053), np.float64(0.0056))"
+boost,C frente a A,-0.006403474355568306,"(np.float64(-0.0112), np.float64(-0.0016))",0.0029156490146067648,"(np.float64(-0.0039), np.float64(0.0096))"

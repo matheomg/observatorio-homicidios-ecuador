@@ -1,0 +1,1214 @@
+{
+ "n_eventos": 46135,
+ "n_cantones_panel": 221,
+ "calidad": {
+  "Filas marcadas como duplicadas": 0.9,
+  "Hora 00:00 asignada por defecto": 1.07,
+  "Hora redondeada a múltiplo de 5 min": 94.03,
+  "Sin coordenada válida": 3.4,
+  "Coordenada repetida en el mismo año": 26.75,
+  "Edad ausente": 2.3,
+  "Sexo no determinado": 0.45,
+  "Motivo sin grupo asignable": 0.1,
+  "Área del hecho ausente": 0.0
+ },
+ "escalamiento": [
+  {
+   "filas": 46135,
+   "segundos": 0.11,
+   "pico_python_MB": 3
+  },
+  {
+   "filas": 461350,
+   "segundos": 0.4,
+   "pico_python_MB": 36
+  },
+  {
+   "filas": 4613500,
+   "segundos": 2.61,
+   "pico_python_MB": 223
+  },
+  {
+   "filas": 18454000,
+   "segundos": 9.33,
+   "pico_python_MB": 791
+  }
+ ],
+ "nacional": [
+  {
+   "anio": 2014,
+   "homicidios": 1310,
+   "poblacion": 15994366.0,
+   "tasa_100k": 8.19
+  },
+  {
+   "anio": 2015,
+   "homicidios": 1050,
+   "poblacion": 16269171.0,
+   "tasa_100k": 6.45
+  },
+  {
+   "anio": 2016,
+   "homicidios": 959,
+   "poblacion": 16532265.0,
+   "tasa_100k": 5.8
+  },
+  {
+   "anio": 2017,
+   "homicidios": 970,
+   "poblacion": 16792803.0,
+   "tasa_100k": 5.78
+  },
+  {
+   "anio": 2018,
+   "homicidios": 996,
+   "poblacion": 17077883.0,
+   "tasa_100k": 5.83
+  },
+  {
+   "anio": 2019,
+   "homicidios": 1189,
+   "poblacion": 17356880.0,
+   "tasa_100k": 6.85
+  },
+  {
+   "anio": 2020,
+   "homicidios": 1372,
+   "poblacion": 17526455.0,
+   "tasa_100k": 7.83
+  },
+  {
+   "anio": 2021,
+   "homicidios": 2495,
+   "poblacion": 17614396.0,
+   "tasa_100k": 14.16
+  },
+  {
+   "anio": 2022,
+   "homicidios": 4886,
+   "poblacion": 17715301.0,
+   "tasa_100k": 27.58
+  },
+  {
+   "anio": 2023,
+   "homicidios": 8248,
+   "poblacion": 17834831.0,
+   "tasa_100k": 46.25
+  },
+  {
+   "anio": 2024,
+   "homicidios": 7063,
+   "poblacion": 17966573.0,
+   "tasa_100k": 39.31
+  },
+  {
+   "anio": 2025,
+   "homicidios": 9281,
+   "poblacion": 18103660.0,
+   "tasa_100k": 51.27
+  }
+ ],
+ "pct_alto": {
+  "2015": 23.5,
+  "2016": 17.6,
+  "2017": 17.2,
+  "2018": 17.6,
+  "2019": 17.6,
+  "2020": 23.1,
+  "2021": 28.1,
+  "2022": 36.7,
+  "2023": 51.6,
+  "2024": 57.5,
+  "2025": 56.6
+ },
+ "region": [
+  {
+   "region": "Costa",
+   "cantones": 85.0,
+   "homicidios": 21307.0,
+   "tasa agregada": 77.0,
+   "tasa mediana del cantón": 53.2
+  },
+  {
+   "region": "Oriente e Insular",
+   "cantones": 41.0,
+   "homicidios": 882.0,
+   "tasa agregada": 30.0,
+   "tasa mediana del cantón": 9.9
+  },
+  {
+   "region": "Sierra",
+   "cantones": 95.0,
+   "homicidios": 2403.0,
+   "tasa agregada": 10.3,
+   "tasa mediana del cantón": 4.6
+  }
+ ],
+ "concentracion_top10": {
+  "2014": 52.0,
+  "2015": 51.3,
+  "2016": 48.7,
+  "2017": 49.3,
+  "2018": 48.3,
+  "2019": 51.2,
+  "2020": 54.7,
+  "2021": 61.4,
+  "2022": 60.7,
+  "2023": 58.5,
+  "2024": 58.7,
+  "2025": 58.4
+ },
+ "gini": {
+  "2014": 0.787,
+  "2015": 0.787,
+  "2016": 0.778,
+  "2017": 0.786,
+  "2018": 0.768,
+  "2019": 0.788,
+  "2020": 0.816,
+  "2021": 0.853,
+  "2022": 0.854,
+  "2023": 0.844,
+  "2024": 0.842,
+  "2025": 0.84
+ },
+ "perfil_2025": {
+  "% con arma de fuego": 87.6,
+  "% hombres": 90.9,
+  "mediana de edad": 30.0,
+  "% área urbana": 77.7,
+  "% de noche (23-05 h, sin hora 00:00)": 21.6
+ },
+ "pca_var": [
+  0.481,
+  0.117,
+  0.106,
+  0.078,
+  0.057
+ ],
+ "atipicos": {
+  "uni": 0,
+  "multi": 30,
+  "ambos": 0
+ },
+ "moran": [
+  {
+   "año": 2015,
+   "I de Moran (log 1+tasa de 2 años)": 0.239,
+   "p (permutación)": 0.001
+  },
+  {
+   "año": 2016,
+   "I de Moran (log 1+tasa de 2 años)": 0.129,
+   "p (permutación)": 0.003
+  },
+  {
+   "año": 2017,
+   "I de Moran (log 1+tasa de 2 años)": 0.192,
+   "p (permutación)": 0.001
+  },
+  {
+   "año": 2018,
+   "I de Moran (log 1+tasa de 2 años)": 0.305,
+   "p (permutación)": 0.001
+  },
+  {
+   "año": 2019,
+   "I de Moran (log 1+tasa de 2 años)": 0.332,
+   "p (permutación)": 0.001
+  },
+  {
+   "año": 2020,
+   "I de Moran (log 1+tasa de 2 años)": 0.329,
+   "p (permutación)": 0.001
+  },
+  {
+   "año": 2021,
+   "I de Moran (log 1+tasa de 2 años)": 0.319,
+   "p (permutación)": 0.001
+  },
+  {
+   "año": 2022,
+   "I de Moran (log 1+tasa de 2 años)": 0.432,
+   "p (permutación)": 0.001
+  },
+  {
+   "año": 2023,
+   "I de Moran (log 1+tasa de 2 años)": 0.486,
+   "p (permutación)": 0.001
+  },
+  {
+   "año": 2024,
+   "I de Moran (log 1+tasa de 2 años)": 0.527,
+   "p (permutación)": 0.001
+  },
+  {
+   "año": 2025,
+   "I de Moran (log 1+tasa de 2 años)": 0.531,
+   "p (permutación)": 0.001
+  }
+ ],
+ "clasificacion": {
+  "y2": {
+   "tabla": [
+    {
+     "modelo": "Línea base R0 (tasa base)",
+     "Brier validación": NaN,
+     "AUC": 0.5,
+     "AUC-PR": 0.5701,
+     "Brier": 0.3327,
+     "Exactitud": 0.4299,
+     "Precisión": 0.0,
+     "Exhaustividad": 0.0,
+     "F1": 0.0,
+     "VN": 190.0,
+     "FP": 0.0,
+     "FN": 252.0,
+     "VP": 0.0,
+     "Aciertos top-10": 10.0,
+     "Umbral": 0.5
+    },
+    {
+     "modelo": "Línea base R1 (persistencia)",
+     "Brier validación": NaN,
+     "AUC": 0.9136,
+     "AUC-PR": 0.905,
+     "Brier": 0.0882,
+     "Exactitud": 0.9118,
+     "Precisión": 0.9419,
+     "Exhaustividad": 0.9008,
+     "F1": 0.9209,
+     "VN": 176.0,
+     "FP": 14.0,
+     "FN": 25.0,
+     "VP": 227.0,
+     "Aciertos top-10": 20.0,
+     "Umbral": 0.5
+    },
+    {
+     "modelo": "Regresión logística (ridge)",
+     "Brier validación": 0.0996,
+     "AUC": 0.9639,
+     "AUC-PR": 0.9781,
+     "Brier": 0.0783,
+     "Exactitud": 0.8778,
+     "Precisión": 0.8536,
+     "Exhaustividad": 0.9484,
+     "F1": 0.8985,
+     "VN": 149.0,
+     "FP": 41.0,
+     "FN": 13.0,
+     "VP": 239.0,
+     "Aciertos top-10": 20.0,
+     "Umbral": 0.4
+    },
+    {
+     "modelo": "Vecinos más cercanos (KNN)",
+     "Brier validación": 0.1036,
+     "AUC": 0.9571,
+     "AUC-PR": 0.9705,
+     "Brier": 0.0751,
+     "Exactitud": 0.8462,
+     "Precisión": 0.8108,
+     "Exhaustividad": 0.9524,
+     "F1": 0.8759,
+     "VN": 134.0,
+     "FP": 56.0,
+     "FN": 12.0,
+     "VP": 240.0,
+     "Aciertos top-10": 20.0,
+     "Umbral": 0.21
+    },
+    {
+     "modelo": "Bosque aleatorio",
+     "Brier validación": 0.0915,
+     "AUC": 0.9649,
+     "AUC-PR": 0.9775,
+     "Brier": 0.0711,
+     "Exactitud": 0.8869,
+     "Precisión": 0.8797,
+     "Exhaustividad": 0.9286,
+     "F1": 0.9035,
+     "VN": 158.0,
+     "FP": 32.0,
+     "FN": 18.0,
+     "VP": 234.0,
+     "Aciertos top-10": 20.0,
+     "Umbral": 0.33
+    },
+    {
+     "modelo": "Boosting de gradiente",
+     "Brier validación": 0.0894,
+     "AUC": 0.9631,
+     "AUC-PR": 0.9762,
+     "Brier": 0.0748,
+     "Exactitud": 0.8688,
+     "Precisión": 0.8674,
+     "Exhaustividad": 0.9087,
+     "F1": 0.8876,
+     "VN": 155.0,
+     "FP": 35.0,
+     "FN": 23.0,
+     "VP": 229.0,
+     "Aciertos top-10": 20.0,
+     "Umbral": 0.34
+    }
+   ],
+   "mejor": "Boosting de gradiente",
+   "hps": {
+    "Regresión logística (ridge)": {
+     "C": 0.01
+    },
+    "Vecinos más cercanos (KNN)": {
+     "k": 10
+    },
+    "Bosque aleatorio": {
+     "max_depth": 8,
+     "min_samples_leaf": 10
+    },
+    "Boosting de gradiente": {
+     "max_depth": 3,
+     "max_iter": 100
+    }
+   }
+  },
+  "y1": {
+   "tabla": [
+    {
+     "modelo": "Línea base R0 (tasa base)",
+     "Brier validación": NaN,
+     "AUC": 0.5,
+     "AUC-PR": 0.5407,
+     "Brier": 0.2991,
+     "Exactitud": 0.4593,
+     "Precisión": 0.0,
+     "Exhaustividad": 0.0,
+     "F1": 0.0,
+     "VN": 203.0,
+     "FP": 0.0,
+     "FN": 239.0,
+     "VP": 0.0,
+     "Aciertos top-10": 13.0,
+     "Umbral": 0.5
+    },
+    {
+     "modelo": "Línea base R1 (persistencia)",
+     "Brier validación": NaN,
+     "AUC": 0.7887,
+     "AUC-PR": 0.7554,
+     "Brier": 0.2104,
+     "Exactitud": 0.7896,
+     "Precisión": 0.8093,
+     "Exhaustividad": 0.7992,
+     "F1": 0.8042,
+     "VN": 158.0,
+     "FP": 45.0,
+     "FN": 48.0,
+     "VP": 191.0,
+     "Aciertos top-10": 13.0,
+     "Umbral": 0.5
+    },
+    {
+     "modelo": "Regresión logística (ridge)",
+     "Brier validación": 0.149,
+     "AUC": 0.9099,
+     "AUC-PR": 0.9352,
+     "Brier": 0.1546,
+     "Exactitud": 0.7602,
+     "Precisión": 0.7125,
+     "Exhaustividad": 0.9331,
+     "F1": 0.808,
+     "VN": 113.0,
+     "FP": 90.0,
+     "FN": 16.0,
+     "VP": 223.0,
+     "Aciertos top-10": 20.0,
+     "Umbral": 0.47
+    },
+    {
+     "modelo": "Vecinos más cercanos (KNN)",
+     "Brier validación": 0.1379,
+     "AUC": 0.8957,
+     "AUC-PR": 0.9106,
+     "Brier": 0.1341,
+     "Exactitud": 0.7443,
+     "Precisión": 0.6994,
+     "Exhaustividad": 0.9247,
+     "F1": 0.7964,
+     "VN": 108.0,
+     "FP": 95.0,
+     "FN": 18.0,
+     "VP": 221.0,
+     "Aciertos top-10": 19.0,
+     "Umbral": 0.32
+    },
+    {
+     "modelo": "Bosque aleatorio",
+     "Brier validación": 0.1491,
+     "AUC": 0.9033,
+     "AUC-PR": 0.9281,
+     "Brier": 0.1299,
+     "Exactitud": 0.7376,
+     "Precisión": 0.6847,
+     "Exhaustividad": 0.954,
+     "F1": 0.7972,
+     "VN": 98.0,
+     "FP": 105.0,
+     "FN": 11.0,
+     "VP": 228.0,
+     "Aciertos top-10": 20.0,
+     "Umbral": 0.3
+    },
+    {
+     "modelo": "Boosting de gradiente",
+     "Brier validación": 0.1503,
+     "AUC": 0.9048,
+     "AUC-PR": 0.9316,
+     "Brier": 0.1432,
+     "Exactitud": 0.7443,
+     "Precisión": 0.6944,
+     "Exhaustividad": 0.9414,
+     "F1": 0.7993,
+     "VN": 104.0,
+     "FP": 99.0,
+     "FN": 14.0,
+     "VP": 225.0,
+     "Aciertos top-10": 20.0,
+     "Umbral": 0.35
+    }
+   ],
+   "mejor": "Vecinos más cercanos (KNN)",
+   "hps": {
+    "Regresión logística (ridge)": {
+     "C": 0.01
+    },
+    "Vecinos más cercanos (KNN)": {
+     "k": 25
+    },
+    "Bosque aleatorio": {
+     "max_depth": 8,
+     "min_samples_leaf": 10
+    },
+    "Boosting de gradiente": {
+     "max_depth": 2,
+     "max_iter": 200
+    }
+   }
+  }
+ },
+ "clasificacion_ic": [
+  {
+   "objetivo": "y2",
+   "modelo": "Regresión logística (ridge)",
+   "referencia": "Línea base R1",
+   "ΔBrier": "-0.0099",
+   "IC ΔBrier": "(np.float64(-0.0291), np.float64(0.0081))",
+   "ΔAUC": "0.0502",
+   "IC ΔAUC": "(np.float64(0.0314), np.float64(0.0686))"
+  },
+  {
+   "objetivo": "y2",
+   "modelo": "Vecinos más cercanos (KNN)",
+   "referencia": "Línea base R1",
+   "ΔBrier": "-0.0134",
+   "IC ΔBrier": "(np.float64(-0.0309), np.float64(0.0051))",
+   "ΔAUC": "0.0436",
+   "IC ΔAUC": "(np.float64(0.0236), np.float64(0.0648))"
+  },
+  {
+   "objetivo": "y2",
+   "modelo": "Bosque aleatorio",
+   "referencia": "Línea base R1",
+   "ΔBrier": "-0.0171",
+   "IC ΔBrier": "(np.float64(-0.035), np.float64(0.0046))",
+   "ΔAUC": "0.0514",
+   "IC ΔAUC": "(np.float64(0.0297), np.float64(0.0715))"
+  },
+  {
+   "objetivo": "y2",
+   "modelo": "Boosting de gradiente",
+   "referencia": "Línea base R1",
+   "ΔBrier": "-0.0127",
+   "IC ΔBrier": "(np.float64(-0.0369), np.float64(0.0111))",
+   "ΔAUC": "0.049",
+   "IC ΔAUC": "(np.float64(0.0263), np.float64(0.074))"
+  },
+  {
+   "objetivo": "y2",
+   "modelo": "Vecinos más cercanos (KNN)",
+   "referencia": "Regresión logística",
+   "ΔBrier": "-0.0033",
+   "IC ΔBrier": "(np.float64(-0.0127), np.float64(0.0063))",
+   "ΔAUC": "-0.0066",
+   "IC ΔAUC": "(np.float64(-0.0161), np.float64(0.0037))"
+  },
+  {
+   "objetivo": "y2",
+   "modelo": "Bosque aleatorio",
+   "referencia": "Regresión logística",
+   "ΔBrier": "-0.007",
+   "IC ΔBrier": "(np.float64(-0.0176), np.float64(0.0019))",
+   "ΔAUC": "0.0012",
+   "IC ΔAUC": "(np.float64(-0.0055), np.float64(0.0079))"
+  },
+  {
+   "objetivo": "y2",
+   "modelo": "Boosting de gradiente",
+   "referencia": "Regresión logística",
+   "ΔBrier": "-0.0038",
+   "IC ΔBrier": "(np.float64(-0.0134), np.float64(0.0071))",
+   "ΔAUC": "-0.0006",
+   "IC ΔAUC": "(np.float64(-0.0094), np.float64(0.0094))"
+  },
+  {
+   "objetivo": "y1",
+   "modelo": "Regresión logística (ridge)",
+   "referencia": "Línea base R1",
+   "ΔBrier": "-0.0556",
+   "IC ΔBrier": "(np.float64(-0.0939), np.float64(-0.0213))",
+   "ΔAUC": "0.1214",
+   "IC ΔAUC": "(np.float64(0.0933), np.float64(0.1535))"
+  },
+  {
+   "objetivo": "y1",
+   "modelo": "Vecinos más cercanos (KNN)",
+   "referencia": "Línea base R1",
+   "ΔBrier": "-0.0772",
+   "IC ΔBrier": "(np.float64(-0.1088), np.float64(-0.0474))",
+   "ΔAUC": "0.1074",
+   "IC ΔAUC": "(np.float64(0.0749), np.float64(0.1394))"
+  },
+  {
+   "objetivo": "y1",
+   "modelo": "Bosque aleatorio",
+   "referencia": "Línea base R1",
+   "ΔBrier": "-0.0806",
+   "IC ΔBrier": "(np.float64(-0.1132), np.float64(-0.0489))",
+   "ΔAUC": "0.1151",
+   "IC ΔAUC": "(np.float64(0.0872), np.float64(0.1447))"
+  },
+  {
+   "objetivo": "y1",
+   "modelo": "Boosting de gradiente",
+   "referencia": "Línea base R1",
+   "ΔBrier": "-0.0683",
+   "IC ΔBrier": "(np.float64(-0.1002), np.float64(-0.0359))",
+   "ΔAUC": "0.1173",
+   "IC ΔAUC": "(np.float64(0.0883), np.float64(0.1481))"
+  },
+  {
+   "objetivo": "y1",
+   "modelo": "Vecinos más cercanos (KNN)",
+   "referencia": "Regresión logística",
+   "ΔBrier": "-0.0201",
+   "IC ΔBrier": "(np.float64(-0.031), np.float64(-0.0085))",
+   "ΔAUC": "-0.0148",
+   "IC ΔAUC": "(np.float64(-0.0264), np.float64(-0.0028))"
+  },
+  {
+   "objetivo": "y1",
+   "modelo": "Bosque aleatorio",
+   "referencia": "Regresión logística",
+   "ΔBrier": "-0.0249",
+   "IC ΔBrier": "(np.float64(-0.0362), np.float64(-0.0143))",
+   "ΔAUC": "-0.0067",
+   "IC ΔAUC": "(np.float64(-0.0155), np.float64(0.0018))"
+  },
+  {
+   "objetivo": "y1",
+   "modelo": "Boosting de gradiente",
+   "referencia": "Regresión logística",
+   "ΔBrier": "-0.0114",
+   "IC ΔBrier": "(np.float64(-0.0197), np.float64(-0.0032))",
+   "ΔAUC": "-0.005",
+   "IC ΔAUC": "(np.float64(-0.0144), np.float64(0.0038))"
+  }
+ ],
+ "regresion": {
+  "con el nivel nacional": [
+   {
+    "modelo": "Persistencia (tasa de t)",
+    "RMSE validación": NaN,
+    "RMSE": 1.2548,
+    "MAE": 0.7887,
+    "R²": 0.4534,
+    "MAE en tasa (por 100.000)": 17.1073
+   },
+   {
+    "modelo": "Media móvil de 3 años",
+    "RMSE validación": NaN,
+    "RMSE": 1.0943,
+    "MAE": 0.7793,
+    "R²": 0.5843,
+    "MAE en tasa (por 100.000)": 17.7125
+   },
+   {
+    "modelo": "Mínimos cuadrados (OLS)",
+    "RMSE validación": 1.1822,
+    "RMSE": 1.215,
+    "MAE": 0.9712,
+    "R²": 0.4876,
+    "MAE en tasa (por 100.000)": 24.6145
+   },
+   {
+    "modelo": "Ridge",
+    "RMSE validación": 1.1394,
+    "RMSE": 1.1912,
+    "MAE": 0.9429,
+    "R²": 0.5074,
+    "MAE en tasa (por 100.000)": 23.074
+   },
+   {
+    "modelo": "Lasso",
+    "RMSE validación": 1.0458,
+    "RMSE": 1.1353,
+    "MAE": 0.8876,
+    "R²": 0.5526,
+    "MAE en tasa (por 100.000)": 19.6598
+   },
+   {
+    "modelo": "Bosque aleatorio",
+    "RMSE validación": 1.0257,
+    "RMSE": 1.1035,
+    "MAE": 0.85,
+    "R²": 0.5773,
+    "MAE en tasa (por 100.000)": 20.3931
+   },
+   {
+    "modelo": "Boosting de gradiente",
+    "RMSE validación": 1.0205,
+    "RMSE": 1.1202,
+    "MAE": 0.859,
+    "R²": 0.5644,
+    "MAE en tasa (por 100.000)": 20.2212
+   }
+  ],
+  "sin el nivel nacional": [
+   {
+    "modelo": "Persistencia (tasa de t)",
+    "RMSE validación": NaN,
+    "RMSE": 1.2548,
+    "MAE": 0.7887,
+    "R²": 0.4534,
+    "MAE en tasa (por 100.000)": 17.1073
+   },
+   {
+    "modelo": "Media móvil de 3 años",
+    "RMSE validación": NaN,
+    "RMSE": 1.0943,
+    "MAE": 0.7793,
+    "R²": 0.5843,
+    "MAE en tasa (por 100.000)": 17.7125
+   },
+   {
+    "modelo": "Mínimos cuadrados (OLS)",
+    "RMSE validación": 1.0572,
+    "RMSE": 1.0469,
+    "MAE": 0.8063,
+    "R²": 0.6196,
+    "MAE en tasa (por 100.000)": 18.273
+   },
+   {
+    "modelo": "Ridge",
+    "RMSE validación": 1.0572,
+    "RMSE": 1.0469,
+    "MAE": 0.8062,
+    "R²": 0.6196,
+    "MAE en tasa (por 100.000)": 18.2729
+   },
+   {
+    "modelo": "Lasso",
+    "RMSE validación": 1.0577,
+    "RMSE": 1.0457,
+    "MAE": 0.8053,
+    "R²": 0.6204,
+    "MAE en tasa (por 100.000)": 18.2596
+   },
+   {
+    "modelo": "Bosque aleatorio",
+    "RMSE validación": 1.038,
+    "RMSE": 1.0846,
+    "MAE": 0.8296,
+    "R²": 0.5917,
+    "MAE en tasa (por 100.000)": 19.6946
+   },
+   {
+    "modelo": "Boosting de gradiente",
+    "RMSE validación": 1.0459,
+    "RMSE": 1.0925,
+    "MAE": 0.8387,
+    "R²": 0.5857,
+    "MAE en tasa (por 100.000)": 20.1683
+   }
+  ]
+ },
+ "regresion_niveles": [
+  {
+   "modelo": "Mínimos cuadrados (OLS)",
+   "RMSE validación": 1.369,
+   "RMSE": 1.873,
+   "MAE": 1.565,
+   "R²": -0.218,
+   "MAE en tasa (por 100.000)": 510.832
+  },
+  {
+   "modelo": "Ridge",
+   "RMSE validación": 1.264,
+   "RMSE": 1.897,
+   "MAE": 1.57,
+   "R²": -0.249,
+   "MAE en tasa (por 100.000)": 623.734
+  },
+  {
+   "modelo": "Lasso",
+   "RMSE validación": 1.05,
+   "RMSE": 1.706,
+   "MAE": 1.411,
+   "R²": -0.011,
+   "MAE en tasa (por 100.000)": 416.605
+  }
+ ],
+ "ablacion": {
+  "tabla": [
+   {
+    "modelo": "logit A",
+    "AUC": 0.9349,
+    "Brier": 0.0943
+   },
+   {
+    "modelo": "boost A",
+    "AUC": 0.94,
+    "Brier": 0.0897
+   },
+   {
+    "modelo": "logit B",
+    "AUC": 0.927,
+    "Brier": 0.0959
+   },
+   {
+    "modelo": "boost B",
+    "AUC": 0.9427,
+    "Brier": 0.0836
+   },
+   {
+    "modelo": "logit C",
+    "AUC": 0.9256,
+    "Brier": 0.0969
+   },
+   {
+    "modelo": "boost C",
+    "AUC": 0.9427,
+    "Brier": 0.0834
+   },
+   {
+    "modelo": "R1 persistencia",
+    "AUC": 0.8438,
+    "Brier": 0.1357
+   }
+  ],
+  "dif": [
+   {
+    "modelo": "logit",
+    "comparación": "B frente a A",
+    "ΔBrier": "0.0017",
+    "IC ΔBrier": "(np.float64(-0.0039), np.float64(0.0072))",
+    "ΔAUC": "-0.008",
+    "IC ΔAUC": "(np.float64(-0.0144), np.float64(-0.0019))"
+   },
+   {
+    "modelo": "logit",
+    "comparación": "C frente a B",
+    "ΔBrier": "0.0011",
+    "IC ΔBrier": "(np.float64(-0.0017), np.float64(0.0042))",
+    "ΔAUC": "-0.0015",
+    "IC ΔAUC": "(np.float64(-0.006), np.float64(0.0031))"
+   },
+   {
+    "modelo": "logit",
+    "comparación": "C frente a A",
+    "ΔBrier": "0.0027",
+    "IC ΔBrier": "(np.float64(-0.004), np.float64(0.0096))",
+    "ΔAUC": "-0.0096",
+    "IC ΔAUC": "(np.float64(-0.0188), np.float64(-0.0))"
+   },
+   {
+    "modelo": "boost",
+    "comparación": "B frente a A",
+    "ΔBrier": "-0.0061",
+    "IC ΔBrier": "(np.float64(-0.0097), np.float64(-0.0029))",
+    "ΔAUC": "0.0028",
+    "IC ΔAUC": "(np.float64(-0.0005), np.float64(0.0061))"
+   },
+   {
+    "modelo": "boost",
+    "comparación": "C frente a B",
+    "ΔBrier": "-0.0003",
+    "IC ΔBrier": "(np.float64(-0.0038), np.float64(0.0028))",
+    "ΔAUC": "-0.0001",
+    "IC ΔAUC": "(np.float64(-0.0053), np.float64(0.0056))"
+   },
+   {
+    "modelo": "boost",
+    "comparación": "C frente a A",
+    "ΔBrier": "-0.0064",
+    "IC ΔBrier": "(np.float64(-0.0112), np.float64(-0.0016))",
+    "ΔAUC": "0.0029",
+    "IC ΔAUC": "(np.float64(-0.0039), np.float64(0.0096))"
+   }
+  ],
+  "anios_mejora": {
+   "logit": 6,
+   "boost": 2
+  }
+ },
+ "agrupamiento": [
+  {
+   "método": "DBSCAN (ε = 1,2 km, 10 puntos)",
+   "n": 6560.0,
+   "grupos": 57.0,
+   "ruido %": 38.171,
+   "silueta": 0.698,
+   "Davies-Bouldin": 0.199,
+   "Calinski-Harabasz": 142390.914,
+   "estabilidad (ARI)": 0.964,
+   "segundos": 0.13,
+   "pico_MB": 1.4
+  },
+  {
+   "método": "HDBSCAN (grupo mínimo 15, 10 puntos)",
+   "n": 6560.0,
+   "grupos": 79.0,
+   "ruido %": 18.918,
+   "silueta": 0.655,
+   "Davies-Bouldin": 0.35,
+   "Calinski-Harabasz": 27961.508,
+   "estabilidad (ARI)": 0.909,
+   "segundos": 1.73,
+   "pico_MB": 2.3
+  },
+  {
+   "método": "K-means (k = 12)",
+   "n": 6560.0,
+   "grupos": 12.0,
+   "ruido %": 0.0,
+   "silueta": 0.628,
+   "Davies-Bouldin": 0.578,
+   "Calinski-Harabasz": 12698.793,
+   "estabilidad (ARI)": 0.972,
+   "segundos": 0.59,
+   "pico_MB": 1.1
+  },
+  {
+   "método": "Mezcla gaussiana (12 componentes)",
+   "n": 6560.0,
+   "grupos": 12.0,
+   "ruido %": 0.0,
+   "silueta": 0.38,
+   "Davies-Bouldin": 1.081,
+   "Calinski-Harabasz": 2607.076,
+   "estabilidad (ARI)": 0.863,
+   "segundos": 1.1,
+   "pico_MB": 4.0
+  },
+  {
+   "método": "Ward jerárquico (k = 12; muestra de 5.000)",
+   "n": 5000.0,
+   "grupos": 12.0,
+   "ruido %": 0.0,
+   "silueta": 0.611,
+   "Davies-Bouldin": 0.621,
+   "Calinski-Harabasz": 9000.017,
+   "estabilidad (ARI)": 0.918,
+   "segundos": 1.02,
+   "pico_MB": 113.1
+  }
+ ],
+ "n_ubicaciones_2025": 6560,
+ "persistencia": [
+  {
+   "método": "DBSCAN",
+   "celdas de 0,5 km": "1416",
+   "área aprox. (km²)": "354.0",
+   "% de homicidios 2025 en las zonas": "48.59",
+   "% en celdas más densas de igual área": "43.56",
+   "diferencia (p.p.)": "5.03",
+   "IC 95 % (p.p.)": "[4.4; 5.8]"
+  },
+  {
+   "método": "HDBSCAN",
+   "celdas de 0,5 km": "2417",
+   "área aprox. (km²)": "604.25",
+   "% de homicidios 2025 en las zonas": "52.42",
+   "% en celdas más densas de igual área": "50.02",
+   "diferencia (p.p.)": "2.4",
+   "IC 95 % (p.p.)": "[1.8; 2.9]"
+  }
+ ],
+ "agrupamiento_escalamiento": [
+  {
+   "método": "DBSCAN",
+   "ubicaciones": 1000,
+   "segundos": 0.02,
+   "pico_python_MB": 0
+  },
+  {
+   "método": "HDBSCAN",
+   "ubicaciones": 1000,
+   "segundos": 0.18,
+   "pico_python_MB": 0
+  },
+  {
+   "método": "DBSCAN",
+   "ubicaciones": 2500,
+   "segundos": 0.04,
+   "pico_python_MB": 0
+  },
+  {
+   "método": "HDBSCAN",
+   "ubicaciones": 2500,
+   "segundos": 0.51,
+   "pico_python_MB": 1
+  },
+  {
+   "método": "DBSCAN",
+   "ubicaciones": 5000,
+   "segundos": 0.08,
+   "pico_python_MB": 1
+  },
+  {
+   "método": "HDBSCAN",
+   "ubicaciones": 5000,
+   "segundos": 1.11,
+   "pico_python_MB": 2
+  },
+  {
+   "método": "DBSCAN",
+   "ubicaciones": 10000,
+   "segundos": 0.22,
+   "pico_python_MB": 2
+  },
+  {
+   "método": "HDBSCAN",
+   "ubicaciones": 10000,
+   "segundos": 3.3,
+   "pico_python_MB": 3
+  },
+  {
+   "método": "DBSCAN",
+   "ubicaciones": 27457,
+   "segundos": 0.78,
+   "pico_python_MB": 6
+  },
+  {
+   "método": "HDBSCAN",
+   "ubicaciones": 27457,
+   "segundos": 17.55,
+   "pico_python_MB": 9
+  }
+ ],
+ "importancia_grupo": [
+  {
+   "grupo": "Historia propia",
+   "aumento del Brier": 0.2658,
+   "desv. est.": 0.016
+  },
+  {
+   "grupo": "Nivel nacional",
+   "aumento del Brier": 0.0,
+   "desv. est.": 0.0
+  },
+  {
+   "grupo": "Vecinos",
+   "aumento del Brier": 0.0195,
+   "desv. est.": 0.0037
+  }
+ ],
+ "importancia_var": [
+  {
+   "variable": "l_tasa",
+   "aumento del Brier al permutar": 0.2121,
+   "desv. est.": 0.0118
+  },
+  {
+   "variable": "l_vec_tasa",
+   "aumento del Brier al permutar": 0.0096,
+   "desv. est.": 0.0026
+  },
+  {
+   "variable": "vec_alto",
+   "aumento del Brier al permutar": 0.0025,
+   "desv. est.": 0.0006
+  },
+  {
+   "variable": "l_vec_tasa_l1",
+   "aumento del Brier al permutar": 0.0021,
+   "desv. est.": 0.0007
+  },
+  {
+   "variable": "costa",
+   "aumento del Brier al permutar": 0.002,
+   "desv. est.": 0.0011
+  },
+  {
+   "variable": "oriente",
+   "aumento del Brier al permutar": 0.0011,
+   "desv. est.": 0.0008
+  }
+ ],
+ "arbol_auc": 0.9500730994152047,
+ "sens_umbral": [
+  {
+   "umbral": "umbral 5",
+   "positivos %": 72.172,
+   "AUC": 0.958,
+   "Brier": 0.075,
+   "F1": 0.9,
+   "AUC R1": 0.881,
+   "Brier R1": 0.111,
+   "ΔBrier frente a R1": -0.035
+  },
+  {
+   "umbral": "umbral 8",
+   "positivos %": 62.67,
+   "AUC": 0.957,
+   "Brier": 0.077,
+   "F1": 0.904,
+   "AUC R1": 0.891,
+   "Brier R1": 0.111,
+   "ΔBrier frente a R1": -0.034
+  },
+  {
+   "umbral": "umbral 10",
+   "positivos %": 57.014,
+   "AUC": 0.963,
+   "Brier": 0.075,
+   "F1": 0.89,
+   "AUC R1": 0.914,
+   "Brier R1": 0.088,
+   "ΔBrier frente a R1": -0.013
+  },
+  {
+   "umbral": "umbral 12",
+   "positivos %": 52.262,
+   "AUC": 0.964,
+   "Brier": 0.077,
+   "F1": 0.872,
+   "AUC R1": 0.894,
+   "Brier R1": 0.106,
+   "ΔBrier frente a R1": -0.029
+  },
+  {
+   "umbral": "umbral 15",
+   "positivos %": 46.606,
+   "AUC": 0.97,
+   "Brier": 0.067,
+   "F1": 0.894,
+   "AUC R1": 0.903,
+   "Brier R1": 0.095,
+   "ΔBrier frente a R1": -0.028
+  },
+  {
+   "umbral": "umbral 20",
+   "positivos %": 40.724,
+   "AUC": 0.985,
+   "Brier": 0.053,
+   "F1": 0.901,
+   "AUC R1": 0.924,
+   "Brier R1": 0.068,
+   "ΔBrier frente a R1": -0.015
+  }
+ ],
+ "sens_pesos": [
+  {
+   "modelo": "Regresión logística · pesos sin pesos",
+   "AUC": 0.964,
+   "Brier": 0.078,
+   "F1": 0.871
+  },
+  {
+   "modelo": "Regresión logística · pesos balanceados",
+   "AUC": 0.964,
+   "Brier": 0.116,
+   "F1": 0.879
+  },
+  {
+   "modelo": "Bosque aleatorio · pesos sin pesos",
+   "AUC": 0.965,
+   "Brier": 0.071,
+   "F1": 0.877
+  },
+  {
+   "modelo": "Bosque aleatorio · pesos balanceados",
+   "AUC": 0.963,
+   "Brier": 0.083,
+   "F1": 0.886
+  }
+ ],
+ "ia": {
+  "cobertura": 1.0,
+  "kappa": 0.9473617613564469,
+  "kappa_ponderado": 0.9989274483434066,
+  "desacuerdos": 4,
+  "baja_confianza": 21
+ },
+ "perfil_lugar": [
+  {
+   "categoria": "VIA_PUBLICA_Y_ESPACIO_URBANO",
+   "homicidios": 29065,
+   "pct_arma_fuego": 87.3,
+   "pct_noche": 23.0,
+   "pct_urbano": 82.7
+  },
+  {
+   "categoria": "VIVIENDA",
+   "homicidios": 7370,
+   "pct_arma_fuego": 67.8,
+   "pct_noche": 28.8,
+   "pct_urbano": 76.6
+  },
+  {
+   "categoria": "ESPACIO_NATURAL_O_RURAL",
+   "homicidios": 3767,
+   "pct_arma_fuego": 59.0,
+   "pct_noche": 20.4,
+   "pct_urbano": 25.2
+  },
+  {
+   "categoria": "COMERCIO_Y_OCIO",
+   "homicidios": 2554,
+   "pct_arma_fuego": 89.7,
+   "pct_noche": 21.1,
+   "pct_urbano": 84.1
+  },
+  {
+   "categoria": "INSTITUCION",
+   "homicidios": 1628,
+   "pct_arma_fuego": 41.5,
+   "pct_noche": 23.5,
+   "pct_urbano": 88.8
+  },
+  {
+   "categoria": "TERRENO_BALDIO",
+   "homicidios": 1091,
+   "pct_arma_fuego": 55.1,
+   "pct_noche": 27.1,
+   "pct_urbano": 49.1
+  },
+  {
+   "categoria": "VEHICULO_Y_TRANSPORTE",
+   "homicidios": 651,
+   "pct_arma_fuego": 88.6,
+   "pct_noche": 19.5,
+   "pct_urbano": 81.7
+  },
+  {
+   "categoria": "NO_CLASIFICABLE",
+   "homicidios": 9,
+   "pct_arma_fuego": 100.0,
+   "pct_noche": 0.0,
+   "pct_urbano": 88.9
+  }
+ ],
+ "tiempo_total_s": 572.1100000000001,
+ "memoria_max_MB": 323.0
+}

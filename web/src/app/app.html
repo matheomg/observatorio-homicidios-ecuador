@@ -1,0 +1,18 @@
+<header class="top">
+  <a class="brand" routerLink="/">Observatorio de homicidios · Ecuador</a>
+  <nav aria-label="Principal">
+    <a routerLink="/" routerLinkActive="on" [routerLinkActiveOptions]="{exact: true}">Inicio</a>
+    <a routerLink="/puntos" routerLinkActive="on">Mapa de puntos</a>
+    <a routerLink="/exploracion" routerLinkActive="on">Exploración</a>
+    <a routerLink="/agrupamiento" routerLinkActive="on">Puntos calientes</a>
+    <a routerLink="/tipologias" routerLinkActive="on">Tipologías</a>
+    <a routerLink="/modelos" routerLinkActive="on">Modelos del estudio</a>
+    <a routerLink="/datos" routerLinkActive="on">Datos y API</a>
+  </nav>
+</header>
+<main><router-outlet /></main>
+<footer class="pie">
+  <p><strong>Cómo leer este tablero.</strong> Mide homicidios intencionales registrados por el Ministerio del Interior (enero de 2014 a septiembre de 2026): es un indicador de violencia letal, no de crimen organizado.
+  Los pronósticos siguen la tendencia reciente: sobreestiman en los cambios de régimen y mejoran poco el ranking frente al promedio de 12 meses (ver el estudio).
+  Los efectos de los toques de queda son exploratorios o sugerentes hasta la prueba confirmatoria.</p>
+</footer>

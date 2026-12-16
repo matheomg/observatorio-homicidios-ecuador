@@ -1,0 +1,10 @@
+indicador,n,%,nota
+Filas marcadas como duplicadas,416,0.9,se conservan: el panel oficial también las cuenta
+Hora 00:00 asignada por defecto,493,1.07,no es una hora real; se excluye del análisis por hora
+Hora redondeada a múltiplo de 5 min,43382,94.03,el reloj del registro es impreciso
+Sin coordenada válida,1570,3.4,no entran en los mapas ni en el agrupamiento
+Coordenada repetida en el mismo año,12341,26.75,se cuenta una vez por ubicación en el agrupamiento
+Edad ausente,1063,2.3,no se usa en los modelos
+Sexo no determinado,209,0.45,
+Motivo sin grupo asignable,47,0.1,el criterio de motivo cambió en enero de 2020
+Área del hecho ausente,1,0.0,

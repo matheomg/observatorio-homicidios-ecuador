@@ -1,0 +1,28 @@
+:root {
+  color-scheme: light;
+  --surface-0: #f6f5f2; --surface-1: #ffffff; --surface-2: #efede8;
+  --text-primary: #1c2430; --text-secondary: #55606e; --border: #d9d6cf; --grid: #e7e4dd;
+  --series-1: #257de0; --series-2: #f47230; --series-3: #00b894; --accent: #1f4e8c; --banda: #14263d;
+  --st-good: #0aac23; --st-warn: #fbb315; --st-crit: #dc3c3d; --st-none: #c9c6bf;
+  --serif: Georgia, 'Times New Roman', serif;
+}* { box-sizing: border-box; }
+html, body { margin: 0; background: var(--surface-0); color: var(--text-primary);
+  font: 14px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+h1 { font-family: var(--serif); font-size: 26px; font-weight: 600; letter-spacing: -.01em; margin: 0 0 6px; } h2 { font-family: var(--serif); font-size: 18px; font-weight: 600; margin: 0 0 10px; } h3 { font-size: 14px; margin: 0 0 6px; }
+a { color: var(--accent); }
+.muted { color: var(--text-secondary); }
+.card { background: var(--surface-1); border: 1px solid var(--border); border-radius: 3px; padding: 16px; }
+.grid-kpi { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; }
+.kpi { border-top: 3px solid var(--accent); }
+.kpi .v { font-family: var(--serif); font-size: 28px; font-weight: 600; letter-spacing: -0.01em; font-variant-numeric: tabular-nums; }
+.kpi .l { color: var(--text-secondary); font-size: 12px; }
+.filters { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 14px 0; }
+select, button.btn { background: var(--surface-1); color: var(--text-primary); border: 1px solid var(--border);
+  border-radius: 4px; padding: 6px 10px; font: inherit; cursor: pointer; }
+button.btn[aria-pressed="true"] { border-color: var(--accent); outline: 1px solid var(--accent); }
+table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
+th, td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--border); vertical-align: top; }
+th { color: var(--text-secondary); font-weight: 600; font-size: 12px; position: sticky; top: 0; background: var(--surface-1); }
+td.num, th.num { text-align: right; }
+tr.link { cursor: pointer; } tr.link:hover td { background: var(--surface-2); }
+.aviso { border-left: 4px solid var(--st-warn); background: var(--surface-2); padding: 10px 14px; border-radius: 6px; }

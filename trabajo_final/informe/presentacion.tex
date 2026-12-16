@@ -1,0 +1,255 @@
+\documentclass[aspectratio=169,11pt]{beamer}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish,es-nodecimaldot]{babel}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{amsmath}
+\graphicspath{{../figuras/}}
+
+% Tema académico simple
+\usetheme{Madrid}
+\usecolortheme{default}
+\definecolor{azulpri}{RGB}{31,58,95}
+\setbeamercolor{palette primary}{bg=azulpri,fg=white}
+\setbeamercolor{palette secondary}{bg=azulpri!85,fg=white}
+\setbeamercolor{palette tertiary}{bg=azulpri!70,fg=white}
+\setbeamercolor{structure}{fg=azulpri}
+\setbeamercolor{title}{bg=azulpri,fg=white}
+\setbeamercolor{frametitle}{bg=azulpri,fg=white}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{footline}[frame number]
+\setbeamerfont{footnote}{size=\tiny}
+\renewcommand{\arraystretch}{1.15}
+
+\title[Régimen alto de homicidios en Ecuador]{Predictibilidad del régimen alto de homicidios\\y puntos calientes en los cantones de Ecuador, 2014--2026}
+\author{Matheo Morales Gualotuña}
+\date{Diciembre de 2026}
+
+\begin{document}
+
+\begin{frame}
+  \titlepage
+\end{frame}
+
+% ------------------------------------------------------------------
+\begin{frame}{Problema y pregunta de investigación}
+  \begin{itemize}
+    \item La tasa nacional de homicidios pasó de 6,8 (2019) a 51,3 (2025) por 100.000 habitantes; el aumento fue muy desigual entre cantones.
+    \item Un análisis previo no pudo distinguir \emph{contagio secuencial} de \emph{choque común}.
+    \item[]
+  \end{itemize}
+  \begin{block}{Pregunta}
+    ¿Qué tan bien puede anticiparse qué cantones estarán en \textbf{régimen alto} (tasa de dos años $\geq 10$ por 100.000) y los cantones vecinos mejoran esa anticipación más allá de la historia propia y del nivel nacional?
+  \end{block}
+  \begin{itemize}
+    \item Enfoque: medir la capacidad predictiva de cada tipo de información, con partición temporal, intervalos y comparación con reglas simples.
+  \end{itemize}
+\end{frame}
+
+% ------------------------------------------------------------------
+\begin{frame}{Datos y calidad}
+  \begin{columns}[T]
+    \begin{column}{0.46\textwidth}
+      \begin{itemize}
+        \item 46.135 homicidios, enero de 2014 a septiembre de 2026 (anonimizados).
+        \item Panel de 221 cantones, 2014--2025, y vecindad por contigüidad.
+        \item 3,4\,\% sin coordenada válida.
+        \item 94\,\% de las horas redondeadas a múltiplos de 5 min.
+        \item Cambio de criterio del motivo en 2020.
+        \item \texttt{pandas} y \texttt{scikit-learn} bastan: el volumen cabe en memoria.
+      \end{itemize}
+    \end{column}
+    \begin{column}{0.54\textwidth}
+      \includegraphics[width=\textwidth]{f01_serie_nacional.png}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+% ------------------------------------------------------------------
+\begin{frame}{Exploración: concentración y dependencia espacial}
+  \begin{columns}[T]
+    \begin{column}{0.56\textwidth}
+      \includegraphics[width=\textwidth]{f03_territorio.png}
+    \end{column}
+    \begin{column}{0.44\textwidth}
+      \begin{itemize}
+        \item Los diez cantones con más homicidios reúnen entre 48\,\% y 61\,\% del total.
+        \item Gini de 0,84 en 2025.
+        \item La Costa tiene varias veces la tasa de la Sierra.
+        \item $I$ de Moran: de 0,13 (2016) a 0,53 (2025).
+        \item 30 cantón-año atípicos (Mahalanobis robusta), conservados.
+      \end{itemize}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+% ------------------------------------------------------------------
+\begin{frame}{Diseño de la evaluación}
+  \begin{itemize}
+    \item \textbf{Partición temporal}: entrenamiento 2016--2021 (70\,\%), validación 2022 (10\,\%), prueba 2023--2024 (20\,\%).
+    \item Hiperparámetros por validación cruzada temporal de ventana expansiva; umbral de decisión elegido en validación; prueba usada una sola vez.
+    \item \textbf{Objetivos}: $y_2$ (pre-especificado; incluye el año actual) y $y_1$ (sin traslape: tasa del año $t+1\geq 10$).
+    \item \textbf{Líneas base}: tasa base y persistencia. \textbf{Modelos}: regresión logística ridge, KNN, bosque aleatorio, boosting.
+    \item Intervalos de 95\,\% remuestreando cantones; origen móvil 2018--2024 para la ablación.
+    \item Prevención de fuga: variables solo de años pasados y escalado dentro del entrenamiento.
+  \end{itemize}
+\end{frame}
+
+% ------------------------------------------------------------------
+\begin{frame}{Clasificación del régimen alto: la persistencia es exigente}
+  \centering
+  \small
+  \begin{tabular}{lcccccc}
+    \toprule
+    & \multicolumn{3}{c}{Objetivo $y_2$} & \multicolumn{3}{c}{Objetivo $y_1$ (sin traslape)}\\
+    \cmidrule(lr){2-4}\cmidrule(lr){5-7}
+    Modelo & AUC & F1 & Brier & AUC & F1 & Brier\\
+    \midrule
+    Persistencia & 0,914 & 0,92 & 0,088 & 0,789 & 0,80 & 0,210\\
+    Logit ridge  & 0,964 & 0,90 & 0,078 & 0,910 & 0,81 & 0,155\\
+    Bosque aleatorio & 0,965 & 0,90 & 0,071 & 0,903 & 0,80 & 0,130\\
+    Boosting     & 0,963 & 0,89 & 0,075 & 0,905 & 0,80 & 0,143\\
+    \bottomrule
+  \end{tabular}
+
+  \vspace{0.4cm}
+  \begin{flushleft}
+  \begin{itemize}
+    \item Con $y_2$: mayor AUC, pero F1 de 0,88 a 0,90 frente a 0,92 de la persistencia; la mejora en Brier no se distingue de cero.
+    \item Con $y_1$: los modelos superan a la persistencia en probabilidades (Brier 0,13--0,16 frente a 0,21).
+    \item Aporte del aprendizaje automático: \textbf{mejores probabilidades y mejor orden}, no mejores decisiones sí/no.
+  \end{itemize}
+  \end{flushleft}
+  {\scriptsize Prueba 2023--2024 (442 cantón-año). Umbral elegido con la validación de 2022.}
+\end{frame}
+
+% ------------------------------------------------------------------
+\begin{frame}{Matriz de confusión, ROC y calibración}
+  \centering
+  \includegraphics[width=0.92\textwidth]{f06_clasificacion.png}
+
+  {\footnotesize Boosting, objetivo $y_2$, prueba 2023--2024. El 57\,\% de los cantones está en régimen alto en la prueba, frente al 23\,\% del entrenamiento.}
+\end{frame}
+
+% ------------------------------------------------------------------
+\begin{frame}{¿Aportan los vecinos? No más allá de la historia propia}
+  \centering
+  \small
+  \begin{tabular}{llcc}
+    \toprule
+    Modelo & Comparación & $\Delta$Brier & IC 95\,\%\\
+    \midrule
+    Boosting & Nivel nacional (B frente a A) & $-0{,}0061$ & $(-0{,}0097;\,-0{,}0029)$\\
+    Boosting & Vecinos (C frente a B)        & $-0{,}0003$ & $(-0{,}0038;\;0{,}0028)$\\
+    Logit    & Nivel nacional (B frente a A) & $\phantom{-}0{,}0017$ & $(-0{,}0039;\;0{,}0072)$\\
+    Logit    & Vecinos (C frente a B)        & $\phantom{-}0{,}0011$ & $(-0{,}0017;\;0{,}0042)$\\
+    \bottomrule
+  \end{tabular}
+
+  \vspace{0.3cm}
+  \begin{flushleft}
+  \begin{itemize}
+    \item $\Delta$Brier negativo = mejora. A: historia propia; B: A más nivel nacional; C: B más vecinos.
+    \item El modelo con vecinos \emph{depende} de esa información (permutación), pero la ablación muestra que es \emph{redundante}.
+    \item Coherente con un choque común, pero \textbf{no prueba} la ausencia de contagio: es capacidad predictiva, no causalidad.
+  \end{itemize}
+  \end{flushleft}
+\end{frame}
+
+% ------------------------------------------------------------------
+\begin{frame}{Predecir la tasa del año siguiente}
+  \begin{columns}[T]
+    \begin{column}{0.5\textwidth}
+      \small
+      \begin{tabular}{lcc}
+        \toprule
+        Modelo (sin nivel nacional) & RMSE & $R^2$\\
+        \midrule
+        Persistencia      & 1,25 & 0,45\\
+        Media móvil 3 años & 1,09 & 0,58\\
+        OLS               & 1,05 & 0,62\\
+        Ridge             & 1,05 & 0,62\\
+        Bosque aleatorio  & 1,08 & 0,59\\
+        Boosting          & 1,09 & 0,59\\
+        \bottomrule
+      \end{tabular}
+    \end{column}
+    \begin{column}{0.5\textwidth}
+      \begin{itemize}
+        \item Con tasas en logaritmo, un modelo lineal ($R^2$ de 0,62) iguala o supera a los árboles.
+        \item Con el nivel nacional los lineales empeoran: queda fuera del rango de entrenamiento.
+        \item Ningún modelo mejora el error medio en tasa de la persistencia (17,1 por 100.000).
+      \end{itemize}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+% ------------------------------------------------------------------
+\begin{frame}{Interpretabilidad}
+  \begin{itemize}
+    \item \textbf{Importancia por permutación} (boosting, $y_2$): la tasa del año $t$ aumenta el Brier en 0,21 al permutarla; la historia propia como grupo, 0,27; los vecinos, 0,02.
+    \item El nivel nacional aparece con importancia cero por una razón técnica: en la prueba queda fuera del rango visto en el entrenamiento.
+    \item \textbf{Regresión logística}: casi todos los coeficientes son positivos, con razones de momios de 1,1 a 1,7 por desviación estándar.
+    \item \textbf{Árbol de profundidad 3}: AUC de 0,95 frente a 0,96 del mejor modelo; casi todo el desempeño se reproduce con reglas legibles.
+    \item[]
+  \end{itemize}
+  \begin{alertblock}{Distinción clave}
+    Estos resultados son \emph{asociación y predicción}, no causalidad.
+  \end{alertblock}
+\end{frame}
+
+% ------------------------------------------------------------------
+\begin{frame}{Puntos calientes: agrupamiento y persistencia}
+  \scriptsize
+  \centering
+  \begin{tabular}{lccccc}
+    \toprule
+    Método & Grupos & Ruido (\%) & Silueta & Davies-Bouldin & Estabilidad (ARI)\\
+    \midrule
+    DBSCAN ($\varepsilon=1{,}2$ km, 10 puntos) & 57 & 38 & 0,70 & 0,20 & 0,96\\
+    HDBSCAN & 79 & 19 & 0,66 & 0,35 & 0,91\\
+    K-means ($k=12$) & 12 & 0 & 0,63 & 0,58 & 0,97\\
+    Mezcla gaussiana & 12 & 0 & 0,38 & 1,08 & 0,86\\
+    Ward (muestra de 5.000) & 12 & 0 & 0,61 & 0,62 & 0,92\\
+    \bottomrule
+  \end{tabular}
+
+  \vspace{0.2cm}
+  \includegraphics[width=0.62\textwidth]{f07_agrupamientos.png}
+
+  \begin{flushleft}\footnotesize
+  Zonas de DBSCAN de 2024 contienen el 48,6\,\% de los homicidios de 2025, frente al 43,6\,\% de celdas densas de igual área: \textbf{+5,0 puntos} (IC 4,4 a 5,8).
+  \end{flushleft}
+\end{frame}
+
+% ------------------------------------------------------------------
+\begin{frame}{Conclusiones, límites y futuro}
+  \begin{itemize}
+    \item La violencia cantonal es muy \textbf{persistente}: una regla de persistencia ya hace casi todo; los modelos aportan mejores probabilidades y orden.
+    \item Los \textbf{vecinos no mejoran} la predicción: coherente con choque común; no prueba que no haya contagio.
+    \item Los puntos calientes son estables y capturan 5 puntos más que una referencia de igual área.
+    \item \textbf{Límites}: dos años de prueba y cambio de entorno; umbral convencional; sin SHAP ni XGBoost; todo es asociación y predicción.
+    \item \textbf{Ética}: riesgo de estigmatización territorial; alertas con revisión humana.
+    \item \textbf{Futuro}: conteos por trimestre, variables de economía criminal, diseño temporal para distinguir contagio de choque común.
+  \end{itemize}
+\end{frame}
+
+% ------------------------------------------------------------------
+\begin{frame}{Referencias}
+  \fontsize{7.5}{9}\selectfont
+  \begin{itemize}\setlength{\itemsep}{2pt}
+    \item Anselin, L. (1995). Local indicators of spatial association---LISA. \emph{Geographical Analysis, 27}(2), 93--115.
+    \item Campello, R. J. G. B., Moulavi, D. y Sander, J. (2013). Density-based clustering based on hierarchical density estimates. En \emph{Advances in Knowledge Discovery and Data Mining} (pp. 160--172). Springer.
+    \item Chainey, S., Tompson, L. y Uhlig, S. (2008). The utility of hotspot mapping for predicting spatial patterns of crime. \emph{Security Journal, 21}(1--2), 4--28.
+    \item Cohen, J. y Tita, G. (1999). Diffusion in homicide. \emph{Journal of Quantitative Criminology, 15}(4), 451--493.
+    \item Ester, M., Kriegel, H.-P., Sander, J. y Xu, X. (1996). A density-based algorithm for discovering clusters in large spatial databases with noise. En \emph{Proceedings of KDD-96} (pp. 226--231). AAAI Press.
+    \item Guevara Rosero, C., Flores, M., Llumiquinga, M. y Tulcán, M. (2026). Spatial patterns of crime in Ecuador. \emph{Investigaciones Regionales, 64}(1), 149--173.
+    \item Kaufman, S., Rosset, S., Perlich, C. y Stitelman, O. (2012). Leakage in data mining. \emph{ACM TKDD, 6}(4), Art. 15.
+    \item Moran, P. A. P. (1950). Notes on continuous stochastic phenomena. \emph{Biometrika, 37}(1--2), 17--23.
+    \item Pedregosa, F. et al. (2011). Scikit-learn: Machine learning in Python. \emph{JMLR, 12}, 2825--2830.
+    \item Rousseeuw, P. J. (1987). Silhouettes: A graphical aid to the interpretation and validation of cluster analysis. \emph{J. Comput. Appl. Math., 20}, 53--65.
+  \end{itemize}
+\end{frame}
+
+\end{document}

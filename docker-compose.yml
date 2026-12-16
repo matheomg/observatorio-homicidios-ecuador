@@ -1,0 +1,41 @@
+# Levanta el observatorio completo: base PostgreSQL con los datos, API (puerto 8000) y visor (puerto 4200).
+# Uso:  docker compose up --build      y abrir http://localhost:4200
+# Si los puertos 8000 o 4200 están ocupados: API_PORT y WEB_PORT los cambian (el visor busca la API en el puerto 8000, así que lo normal es dejarlos).
+services:
+  db:
+    image: postgres:18
+    environment:
+      POSTGRES_USER: observatorio
+      POSTGRES_PASSWORD: observatorio
+      POSTGRES_DB: monitoreo_homicidios
+    volumes:
+      - ./docker/init:/docker-entrypoint-initdb.d:ro   # carga la base solo la primera vez
+      - datos_pg:/var/lib/postgresql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U observatorio -d monitoreo_homicidios"]
+      interval: 5s
+      timeout: 5s
+      retries: 60
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile.api
+    environment:
+      PGHOST: db
+      PGPORT: "5432"
+      APP_DB: monitoreo_homicidios
+      APP_USER: observatorio
+      APP_PASSWORD: observatorio
+    depends_on:
+      db:
+        condition: service_healthy
+    ports:
+      - "${API_PORT:-8000}:8000"
+  web:
+    build: ./web
+    depends_on:
+      - api
+    ports:
+      - "${WEB_PORT:-4200}:80"
+volumes:
+  datos_pg:

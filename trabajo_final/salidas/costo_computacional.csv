@@ -1,0 +1,31 @@
+operación,segundos,pico_python_MB,memoria_proceso_MB
+"Carga de eventos, panel y vecindad",0.88,10.5,233
+Construcción del panel analítico,1.84,2.5,237
+Clasificación y2: Regresión logística (ridge) (búsqueda + ajuste final),1.54,1.0,303
+Clasificación y2: Vecinos más cercanos (KNN) (búsqueda + ajuste final),1.37,1.2,303
+Clasificación y2: Bosque aleatorio (búsqueda + ajuste final),109.29,4.6,296
+Clasificación y2: Boosting de gradiente (búsqueda + ajuste final),17.56,2.5,296
+Clasificación y1: Regresión logística (ridge) (búsqueda + ajuste final),1.45,1.0,296
+Clasificación y1: Vecinos más cercanos (KNN) (búsqueda + ajuste final),1.26,1.2,296
+Clasificación y1: Bosque aleatorio (búsqueda + ajuste final),107.09,3.7,301
+Clasificación y1: Boosting de gradiente (búsqueda + ajuste final),13.35,2.3,301
+Regresión: Mínimos cuadrados (OLS) (búsqueda + ajuste final),0.13,0.7,304
+Regresión: Ridge (búsqueda + ajuste final),0.44,0.7,304
+Regresión: Lasso (búsqueda + ajuste final),0.46,0.7,304
+Regresión: Bosque aleatorio (búsqueda + ajuste final),89.69,2.4,306
+Regresión: Boosting de gradiente (búsqueda + ajuste final),12.33,2.0,308
+Regresión: Mínimos cuadrados (OLS) (búsqueda + ajuste final),0.1,0.7,304
+Regresión: Ridge (búsqueda + ajuste final),0.43,0.7,304
+Regresión: Lasso (búsqueda + ajuste final),0.41,0.7,304
+Regresión: Bosque aleatorio (búsqueda + ajuste final),114.3,2.6,307
+Regresión: Boosting de gradiente (búsqueda + ajuste final),42.57,1.9,309
+Regresión: Mínimos cuadrados (OLS) (búsqueda + ajuste final),0.43,0.7,310
+Regresión: Ridge (búsqueda + ajuste final),1.58,0.7,310
+Regresión: Lasso (búsqueda + ajuste final),1.52,0.7,310
+Ablación con origen móvil (7 años x 3 conjuntos x 2 modelos),30.45,3.0,310
+"Agrupamiento: DBSCAN (ε = 1,2 km, 10 puntos)",0.13,1.4,311
+"Agrupamiento: HDBSCAN (grupo mínimo 15, 10 puntos)",1.73,2.3,311
+Agrupamiento: K-means (k = 12),0.59,1.1,312
+Agrupamiento: Mezcla gaussiana (12 componentes),1.1,4.0,313
+Agrupamiento: Ward jerárquico (k = 12; muestra de 5.000),1.02,113.1,312
+Sensibilidad al umbral (6 umbrales),17.07,3.6,323

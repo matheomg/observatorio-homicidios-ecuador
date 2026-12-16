@@ -1,0 +1,11 @@
+.top { position: sticky; top: 0; z-index: 30; display: flex; align-items: center; gap: 28px; padding: 0 28px; min-height: 72px; background: var(--banda); box-shadow: 0 1px 0 rgba(255,255,255,.08), 0 2px 8px rgba(20,38,61,.25); }
+.brand { font-weight: 600; font-size: 17px; color: #fff; text-decoration: none; letter-spacing: .01em; }
+nav { display: flex; gap: 2px; flex-wrap: wrap; justify-content: flex-end; }
+nav a { white-space: nowrap; padding: 9px 10px; border-radius: 4px; text-decoration: none; color: #c5d2e3; font-size: 14px; } nav a:hover { background: rgba(255,255,255,.1); color: #fff; }
+nav a.on { background: rgba(255,255,255,.16); color: #fff; font-weight: 600; }
+main { max-width: 1280px; margin: 0 auto; padding: 18px 24px 8px; }
+.pie { max-width: 1280px; margin: 0 auto; padding: 8px 24px 28px; color: var(--text-secondary); font-size: 12px; }
+@media (max-width: 720px) { .top { flex-direction: column; align-items: flex-start; gap: 4px; padding: 10px 16px; min-height: 0; } .brand { font-size: 15px; } nav { max-width: 100%; overflow-x: auto; padding-bottom: 2px; } nav a { white-space: nowrap; } main { padding: 14px 16px 8px; } .pie { padding: 8px 16px 24px; } }
+
+/* la franja fija no debe tapar los titulos a los que se llega por enlace interno */
+[id] { scroll-margin-top: 88px; }
