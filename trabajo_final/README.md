@@ -18,14 +18,14 @@ Investigación aplicada con datos reales del registro de homicidios intencionale
 
 ## Cómo reproducir
 
-### Opción A: Google Colab
+### En Google Colab
 
 1. Subir la carpeta `trabajo final` completa a Google Drive (o subir `trabajo_final.ipynb`, `diccionario_variables.csv` y la carpeta `datos/` a la sesión de Colab, en `/content`).
 2. Abrir `trabajo_final.ipynb` en Colab. Si los archivos están en Drive, montar Drive con `from google.colab import drive; drive.mount('/content/drive')` y copiar o cambiar de directorio a la carpeta (`%cd /content/drive/MyDrive/trabajo_final`).
 3. Menú *Entorno de ejecución → Reiniciar y ejecutar todo*. El cuaderno no necesita instalar nada: usa `numpy`, `pandas`, `scipy`, `scikit-learn`, `matplotlib` y `psutil`, que Colab trae instalados.
-4. Tiempo esperado: unos minutos en la CPU gratuita de Colab. El tiempo y la memoria de cada operación se imprimen en la sección 8.
+4. Tiempo esperado: entre 10 y 25 minutos en la CPU gratuita de Colab. El tiempo y la memoria de cada operación se imprimen en la sección 8.
 
-### Opción B: local
+### En un equipo local
 
 ```bash
 python -m venv .venv && source .venv/bin/activate        # en Windows: .venv\Scripts\activate
