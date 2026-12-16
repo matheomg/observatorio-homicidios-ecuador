@@ -22,7 +22,7 @@
 \setbeamerfont{footnote}{size=\tiny}
 \renewcommand{\arraystretch}{1.15}
 
-\title[Régimen alto de homicidios en Ecuador]{Predictibilidad del régimen alto de homicidios\\y puntos calientes en los cantones de Ecuador, 2014--2026}
+\title[Régimen alto de homicidios en Ecuador]{Predicción de homicidios\\y puntos calientes en los cantones de Ecuador, 2014--2026}
 \author{Matheo Morales Gualotuña}
 \date{Diciembre de 2026}
 
@@ -36,11 +36,10 @@
 \begin{frame}{Problema y pregunta de investigación}
   \begin{itemize}
     \item La tasa nacional de homicidios pasó de 6,8 (2019) a 51,3 (2025) por 100.000 habitantes; el aumento fue muy desigual entre cantones.
-    \item Un análisis previo no pudo distinguir \emph{contagio secuencial} de \emph{choque común}.
     \item[]
   \end{itemize}
   \begin{block}{Pregunta}
-    ¿Qué tan bien puede anticiparse qué cantones estarán en \textbf{régimen alto} (tasa de dos años $\geq 10$ por 100.000) y los cantones vecinos mejoran esa anticipación más allá de la historia propia y del nivel nacional?
+    ¿Qué tan bien puede anticiparse qué cantones estarán en \textbf{régimen alto} y los cantones vecinos mejoran esa anticipación más allá de la historia propia y del nivel nacional?
   \end{block}
   \begin{itemize}
     \item Enfoque: medir la capacidad predictiva de cada tipo de información, con partición temporal, intervalos y comparación con reglas simples.
@@ -118,7 +117,7 @@
   \begin{itemize}
     \item Con $y_2$: mayor AUC, pero F1 de 0,88 a 0,90 frente a 0,92 de la persistencia; la mejora en Brier no se distingue de cero.
     \item Con $y_1$: los modelos superan a la persistencia en probabilidades (Brier 0,13--0,16 frente a 0,21).
-    \item Aporte del aprendizaje automático: \textbf{mejores probabilidades y mejor orden}, no mejores decisiones sí/no.
+    \item Aporte del aprendizaje automático.
   \end{itemize}
   \end{flushleft}
   {\scriptsize Prueba 2023--2024 (442 cantón-año). Umbral elegido con la validación de 2022.}
@@ -157,33 +156,6 @@
   \end{flushleft}
 \end{frame}
 
-% ------------------------------------------------------------------
-\begin{frame}{Predecir la tasa del año siguiente}
-  \begin{columns}[T]
-    \begin{column}{0.5\textwidth}
-      \small
-      \begin{tabular}{lcc}
-        \toprule
-        Modelo (sin nivel nacional) & RMSE & $R^2$\\
-        \midrule
-        Persistencia      & 1,25 & 0,45\\
-        Media móvil 3 años & 1,09 & 0,58\\
-        OLS               & 1,05 & 0,62\\
-        Ridge             & 1,05 & 0,62\\
-        Bosque aleatorio  & 1,08 & 0,59\\
-        Boosting          & 1,09 & 0,59\\
-        \bottomrule
-      \end{tabular}
-    \end{column}
-    \begin{column}{0.5\textwidth}
-      \begin{itemize}
-        \item Con tasas en logaritmo, un modelo lineal ($R^2$ de 0,62) iguala o supera a los árboles.
-        \item Con el nivel nacional los lineales empeoran: queda fuera del rango de entrenamiento.
-        \item Ningún modelo mejora el error medio en tasa de la persistencia (17,1 por 100.000).
-      \end{itemize}
-    \end{column}
-  \end{columns}
-\end{frame}
 
 % ------------------------------------------------------------------
 \begin{frame}{Interpretabilidad}
@@ -224,14 +196,11 @@
 \end{frame}
 
 % ------------------------------------------------------------------
-\begin{frame}{Conclusiones, límites y futuro}
+\begin{frame}{Conclusiones y límites}
   \begin{itemize}
     \item La violencia cantonal es muy \textbf{persistente}: una regla de persistencia ya hace casi todo; los modelos aportan mejores probabilidades y orden.
     \item Los \textbf{vecinos no mejoran} la predicción: coherente con choque común; no prueba que no haya contagio.
     \item Los puntos calientes son estables y capturan 5 puntos más que una referencia de igual área.
-    \item \textbf{Límites}: dos años de prueba y cambio de entorno; umbral convencional; sin SHAP ni XGBoost; todo es asociación y predicción.
-    \item \textbf{Ética}: riesgo de estigmatización territorial; alertas con revisión humana.
-    \item \textbf{Futuro}: conteos por trimestre, variables de economía criminal, diseño temporal para distinguir contagio de choque común.
   \end{itemize}
 \end{frame}
 
